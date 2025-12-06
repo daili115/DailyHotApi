@@ -443,4 +443,22 @@ export type RouterType = {
     url: string;
     mobileUrl: string;
   };
+  theverge: {
+    id: string;
+    title: string;
+    hot: number | undefined;
+    timestamp: number | undefined;
+    url: string;
+    mobileUrl: string;
+    img: string;
+  };
+  bbc: {
+    id: string;
+    title: string;
+    hot: number | undefined;
+    timestamp: number | undefined;
+    url: string;
+    mobileUrl: string;
+    img: string;
+  };
 };
